@@ -11,7 +11,7 @@
 全くArduinoと関係がなさそうなので、いじってません。
 
 ### grove.js
-Groveという電子工作キットの専用blockが定義されてます。
+[Grove](https://www.switch-science.com/catalog/list/145/)という簡単電子工作キットの専用blockが定義されてます。
 自分は、Groveを使わないので、いじってません。
 
 ### inout.js
@@ -24,7 +24,7 @@ Groveという電子工作キットの専用blockが定義されてます。
 - custom_tone（Tone本来の関数ブロック）
 - pulsein
 
-### [involt.js](http://involt.github.io/gettingstarted.html)
+### [involt.js](http://involt.github.io/index.html)
 HTMLでarduinoのピン制御ができるChromeの拡張があったので、思わず追加しました。
 - involt_directmode
 - involt_chromereceive
