@@ -5,4 +5,4 @@ Welcome to the BlocklyDuino wiki!
 まずは、基本的なところから整理していきます。
 
 - [フォルダ構造の説明](FolderStracture)
-- [blocksフォルダの中身](blocksFolder)
+- [ブロックの作成方法](CreateBlocks)

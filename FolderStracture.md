@@ -1,7 +1,7 @@
 # フォルダ構造
 BlocklyDuinoは、次のようなフォルダ構造になっています。
 
-## blocks
+## [blocks](blocksFolder)
 その名のとおり、Blocklyのブロックを定義しているファイル群です。
 
 ## core
